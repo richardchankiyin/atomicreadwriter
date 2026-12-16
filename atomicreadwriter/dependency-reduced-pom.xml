@@ -61,7 +61,7 @@
               <finalName>benchmarks</finalName>
               <transformers>
                 <transformer>
-                  <mainClass>com.richard.AtomicReadWriterBenchmarkRunner</mainClass>
+                  <mainClass>org.openjdk.jmh.Main</mainClass>
                 </transformer>
                 <transformer />
               </transformers>
