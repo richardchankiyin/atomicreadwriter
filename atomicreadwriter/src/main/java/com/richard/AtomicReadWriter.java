@@ -54,7 +54,7 @@ class VarHandleAtomicReadWriter<V> implements AtomicReadWriter<V> {
 
 	
 	@SuppressWarnings("unused")
-	private V value;
+	private volatile V value;
 	private static final VarHandle vh;
 	
     static {
@@ -194,7 +194,7 @@ class ReentranceLockReadWriter<V> implements AtomicReadWriter<V> {
 
 class StampedLockReadWriter<V> implements AtomicReadWriter<V> {
 
-    private V value;
+    private volatile V value;
     private final StampedLock lock = new StampedLock();
 
     public StampedLockReadWriter(V init) {
